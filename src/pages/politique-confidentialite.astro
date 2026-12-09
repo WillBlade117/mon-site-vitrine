@@ -1,13 +1,13 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import Layout from "../layouts/Layout.astro";
 
 const pageTitle = "Politique de Confidentialité | Vos Données";
-const pageDescription = "Comment je traite et protège vos données personnelles (RGPD).";
+const pageDescription =
+  "Comment je traite et protège vos données personnelles (RGPD).";
 const lastUpdate = "3 Mars 2026";
 ---
 
 <Layout title={pageTitle} description={pageDescription}>
-  
   <section class="pt-32 pb-12 px-6 bg-artisan-bg">
     <div class="mx-auto max-w-3xl text-center">
       <span class="inline-block text-artisan-accent font-bold tracking-widest uppercase text-sm mb-4">
@@ -17,55 +17,78 @@ const lastUpdate = "3 Mars 2026";
         Politique de Confidentialité
       </h1>
       <p class="text-lg text-artisan-muted font-sans max-w-xl mx-auto">
-        Ici, pas de jargon complexe. Juste des explications claires sur les (rares) données que je collecte et comment je les protège.
+        Ici, pas de jargon complexe. Juste des explications claires sur les
+        (rares) données que je collecte et comment je les protège.
       </p>
     </div>
   </section>
 
   <section class="pb-24 px-6 bg-artisan-bg">
     <div class="mx-auto max-w-3xl space-y-12">
-
       <div class="bg-white rounded-2xl p-8 shadow-sm ring-1 ring-artisan-text/5 relative overflow-hidden">
         <h2 class="font-serif text-2xl font-bold text-artisan-text mb-6 flex items-center gap-3">
-          <span class="text-artisan-accent text-3xl">01.</span> Collecte et Conservation
+          <span class="text-artisan-accent text-3xl">01.</span> Collecte et
+          Conservation
         </h2>
         <p class="text-artisan-muted font-sans mb-6">
-          Je limite la collecte de données au strict nécessaire pour pouvoir travailler avec vous.
+          Je limite la collecte de données au strict nécessaire pour pouvoir
+          travailler avec vous.
         </p>
-        
+
         <div class="bg-artisan-bg rounded-lg p-6 border border-artisan-text/10 mb-6">
-          <h3 class="font-bold text-artisan-text mb-4 text-sm uppercase tracking-wide">Données traitées :</h3>          
-          <ul class="space-y-3 font-sans text-artisan-muted">            
+          <h3 class="font-bold text-artisan-text mb-4 text-sm uppercase tracking-wide">
+            Données traitées :
+          </h3>
+          <ul class="space-y-3 font-sans text-artisan-muted">
             <li class="flex items-baseline gap-3">
               <span class="text-artisan-accent text-xs">●</span>
-              <span><strong>Identité :</strong> Nom, Prénom, ou Nom de l'entreprise (SIRET).</span>
-            </li>            
-            <li class="flex items-baseline gap-3">
-              <span class="text-artisan-accent text-xs">●</span>
-              <span><strong>Contact :</strong> Adresse email, numéro de téléphone.</span>
-            </li>          
-            <li class="flex items-baseline gap-3">
-              <span class="text-artisan-accent text-xs">●</span>
-              <span><strong>Facturation :</strong> Adresse postale (obligatoire pour l'établissement des factures).</span>
+              <span>
+                <strong>Identité :</strong> Nom, Prénom, ou Nom de l'entreprise
+                (SIRET).
+              </span>
             </li>
             <li class="flex items-baseline gap-3">
               <span class="text-artisan-accent text-xs">●</span>
-              <span><strong>Projet :</strong> Les informations techniques que vous partagez concernant votre besoin.</span>
-            </li>            
+              <span>
+                <strong>Contact :</strong> Adresse email, numéro de téléphone.
+              </span>
+            </li>
+            <li class="flex items-baseline gap-3">
+              <span class="text-artisan-accent text-xs">●</span>
+              <span>
+                <strong>Facturation :</strong> Adresse postale (obligatoire pour
+                l'établissement des factures).
+              </span>
+            </li>
+            <li class="flex items-baseline gap-3">
+              <span class="text-artisan-accent text-xs">●</span>
+              <span>
+                <strong>Projet :</strong> Les informations techniques que vous
+                partagez concernant votre besoin.
+              </span>
+            </li>
           </ul>
         </div>
 
         <div class="bg-artisan-bg rounded-lg p-6 border border-artisan-text/10">
-          <h3 class="font-bold text-artisan-text mb-4 text-sm uppercase tracking-wide">Durée de conservation :</h3>          
-          <ul class="space-y-3 font-sans text-artisan-muted">            
+          <h3 class="font-bold text-artisan-text mb-4 text-sm uppercase tracking-wide">
+            Durée de conservation :
+          </h3>
+          <ul class="space-y-3 font-sans text-artisan-muted">
             <li class="flex items-baseline gap-3">
               <span class="text-artisan-accent text-xs">●</span>
-              <span><strong>Documents comptables (Devis/Factures) :</strong> 10 ans (obligation légale).</span>
-            </li>            
+              <span>
+                <strong>Documents comptables (Devis/Factures) :</strong> 10 ans
+                (obligation légale).
+              </span>
+            </li>
             <li class="flex items-baseline gap-3">
               <span class="text-artisan-accent text-xs">●</span>
-              <span><strong>Données de prospection / Contact :</strong> 3 ans après notre dernier échange.</span>
-            </li>          
+              <span>
+                <strong>Données de prospection / Contact :</strong> 3 ans après
+                notre dernier échange.
+              </span>
+            </li>
           </ul>
         </div>
       </div>
@@ -76,57 +99,81 @@ const lastUpdate = "3 Mars 2026";
         </h2>
         <div class="prose prose-brown text-artisan-muted font-sans leading-relaxed">
           <p>
-            Ce site a été conçu avec une approche éthique. <strong>Je n'utilise aucun cookie publicitaire tiers</strong> (type Facebook Pixel ou traceurs de revente de données).
+            Ce site a été conçu avec une approche éthique.{" "}
+            <strong>Je n'utilise aucun cookie publicitaire tiers</strong> (type
+            Facebook Pixel ou traceurs de revente de données).
           </p>
           <p>
-            Pour adapter ce site aux demandes de ses visiteurs et améliorer votre expérience, je mesure le nombre de visites et l'activité via <strong>Matomo</strong>, un outil libre hébergé sur mes propres serveurs en France.
+            Pour adapter ce site aux demandes de ses visiteurs et améliorer
+            votre expérience, je mesure le nombre de visites et l'activité via{" "}
+            <strong>Matomo</strong>, un outil libre hébergé sur mes propres
+            serveurs en France.
           </p>
           <p>
-            Cet outil est paramétré pour être en totale conformité avec les recommandations de la CNIL et est donc <strong>exempté du recueil de consentement</strong> (pas de bandeau cookies). Votre adresse IP est anonymisée, rendant impossible votre identification technique.
+            Cet outil est paramétré pour être en totale conformité avec les
+            recommandations de la CNIL et est donc{" "}
+            <strong>exempté du recueil de consentement</strong> (pas de bandeau
+            cookies). Votre adresse IP est anonymisée, rendant impossible votre
+            identification technique.
           </p>
-          
+
           <div class="mt-6 p-6 bg-white rounded-lg border border-artisan-text/10 shadow-sm">
-            <h3 class="text-sm font-bold text-artisan-text mb-3 uppercase tracking-wide">Droit d'opposition (Opt-out) :</h3>
-            <p class="text-sm mb-4">Bien que ce suivi soit totalement anonyme, vous pouvez choisir de ne pas être comptabilisé dans nos statistiques de trafic :</p>
-            
+            <h3 class="text-sm font-bold text-artisan-text mb-3 uppercase tracking-wide">
+              Droit d'opposition (Opt-out) :
+            </h3>
+            <p class="text-sm mb-4">
+              Bien que ce suivi soit totalement anonyme, vous pouvez choisir de
+              ne pas être comptabilisé dans nos statistiques de trafic :
+            </p>
+
             <div class="bg-gray-50 rounded-lg p-4 border border-gray-200 flex items-start gap-3">
-              <input 
-                type="checkbox" 
-                id="matomo-optout" 
-                class="mt-1 w-5 h-5 text-artisan-accent border-gray-300 rounded focus:ring-artisan-accent" 
-                checked 
+              <input
+                type="checkbox"
+                id="matomo-optout"
+                class="mt-1 w-5 h-5 text-artisan-accent border-gray-300 rounded focus:ring-artisan-accent"
+                checked
               />
-              <label for="matomo-optout" class="text-sm text-artisan-muted cursor-pointer" id="optout-text">
-                Vous êtes actuellement suivi(e) de manière anonyme. Décochez cette case pour vous exclure du suivi.
+              <label
+                for="matomo-optout"
+                class="text-sm text-artisan-muted cursor-pointer"
+                id="optout-text"
+              >
+                Vous êtes actuellement suivi(e) de manière anonyme. Décochez
+                cette case pour vous exclure du suivi.
               </label>
             </div>
 
             <script is:inline>
-              document.addEventListener('DOMContentLoaded', function() {
-                const checkbox = document.getElementById('matomo-optout');
-                const labelText = document.getElementById('optout-text');
+              document.addEventListener("DOMContentLoaded", function () {
+                const checkbox = document.getElementById("matomo-optout");
+                const labelText = document.getElementById("optout-text");
 
-                if (typeof _paq !== 'undefined') {
-                  _paq.push([function() {
-                    if (this.isUserOptedOut()) {
-                      checkbox.checked = false;
-                      labelText.textContent = "Vous êtes actuellement exclu(e) du suivi. Cochez cette case pour réactiver le suivi anonyme.";
-                    }
-                  }]);
+                if (typeof _paq !== "undefined") {
+                  _paq.push([
+                    function () {
+                      if (this.isUserOptedOut()) {
+                        checkbox.checked = false;
+                        labelText.textContent =
+                          "Vous êtes actuellement exclu(e) du suivi. Cochez cette case pour réactiver le suivi anonyme.";
+                      }
+                    },
+                  ]);
 
-                  checkbox.addEventListener('change', function() {
+                  checkbox.addEventListener("change", function () {
                     if (this.checked) {
-                      _paq.push(['forgetUserOptOut']);
-                      labelText.textContent = "Vous êtes actuellement suivi(e) de manière anonyme. Décochez cette case pour vous exclure du suivi.";
+                      _paq.push(["forgetUserOptOut"]);
+                      labelText.textContent =
+                        "Vous êtes actuellement suivi(e) de manière anonyme. Décochez cette case pour vous exclure du suivi.";
                     } else {
-                      _paq.push(['optUserOut']);
-                      labelText.textContent = "Vous êtes actuellement exclu(e) du suivi. Cochez cette case pour réactiver le suivi anonyme.";
+                      _paq.push(["optUserOut"]);
+                      labelText.textContent =
+                        "Vous êtes actuellement exclu(e) du suivi. Cochez cette case pour réactiver le suivi anonyme.";
                     }
                   });
                 }
               });
             </script>
-            </div>
+          </div>
         </div>
       </div>
 
@@ -135,13 +182,18 @@ const lastUpdate = "3 Mars 2026";
           03. Utilisation & Partage
         </h2>
         <p class="text-artisan-muted font-sans leading-relaxed mb-4">
-          Les données que vous me confiez servent à un seul but : <strong>gérer notre relation commerciale</strong> (réponse aux devis, création de votre projet, facturation et maintenance).
+          Les données que vous me confiez servent à un seul but :{" "}
+          <strong>gérer notre relation commerciale</strong> (réponse aux devis,
+          création de votre projet, facturation et maintenance).
         </p>
         <p class="text-artisan-text font-bold font-serif italic text-lg border-l-4 border-artisan-accent pl-4 py-2 my-6 bg-white shadow-sm">
-          "Je ne revends, ne loue et ne partage jamais vos données personnelles à des tiers à des fins publicitaires."
+          "Je ne revends, ne loue et ne partage jamais vos données personnelles
+          à des tiers à des fins publicitaires."
         </p>
         <p class="text-artisan-muted font-sans leading-relaxed">
-          Les seuls tiers pouvant avoir accès techniquement à certaines données sont mes prestataires techniques stricts (comme mon hébergeur o2switch en France), qui sont eux-mêmes soumis au RGPD.
+          Les seuls tiers pouvant avoir accès techniquement à certaines données
+          sont mes prestataires techniques stricts (comme mon hébergeur o2switch
+          en France), qui sont eux-mêmes soumis au RGPD.
         </p>
       </div>
 
@@ -150,22 +202,37 @@ const lastUpdate = "3 Mars 2026";
           04. Vos Droits
         </h2>
         <p class="text-gray-300 font-sans mb-6">
-          Conformément au RGPD, vous disposez d’un droit d’accès, de rectification et de suppression de vos données personnelles. Pour exercer ce droit, envoyez-moi simplement un message.
+          Conformément au RGPD, vous disposez d’un droit d’accès, de
+          rectification et de suppression de vos données personnelles. Pour
+          exercer ce droit, envoyez-moi simplement un message.
         </p>
-        <a href="mailto:sart.william@gmail.com" class="inline-flex items-center gap-2 text-artisan-accent hover:text-white font-bold transition-colors border-b border-artisan-accent pb-1">
+        <a
+          href="mailto:sart.william@gmail.com"
+          class="inline-flex items-center gap-2 text-artisan-accent hover:text-white font-bold transition-colors border-b border-artisan-accent pb-1"
+        >
           Exercer mes droits par email (sart.william@gmail.com)
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="2"
+            stroke="currentColor"
+            class="w-4 h-4"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
+            />
           </svg>
         </a>
       </div>
 
       <div class="pt-8 border-t border-artisan-text/10 text-center">
         <p class="text-sm text-artisan-muted italic font-sans">
-          Dérière mise à jour : {lastUpdate}
+          Dernière mise à jour : {lastUpdate}
         </p>
       </div>
-
     </div>
   </section>
 </Layout>
