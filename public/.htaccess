@@ -11,11 +11,12 @@ Redirect 301 /portfolio /#portfolio
 # Si un dossier n'a pas d'index.html, le serveur ne montrera pas la liste des fichiers
 Options -Indexes
 
-# 3. FORCER LE HTTPS (Cadenas Vert)
+# 3. FORCER LE HTTPS ET L'URL CANONIQUE (SANS WWW)
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  RewriteCond %{HTTPS} off
-  RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  RewriteCond %{HTTPS} off [OR]
+  RewriteCond %{HTTP_HOST} ^www\.william-sart\.fr$ [NC]
+  RewriteRule ^(.*)$ https://william-sart.fr/$1 [L,R=301]
 </IfModule>
 
 # 4. EN-TÊTES DE SÉCURITÉ (HEADERS)
@@ -33,7 +34,10 @@ Options -Indexes
   ExpiresByType image/jpeg "access plus 1 year"
   ExpiresByType image/gif "access plus 1 year"
   ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
   ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType font/woff "access plus 1 year"
   ExpiresByType text/css "access plus 1 month"
   ExpiresByType application/javascript "access plus 1 month"
 </IfModule>
