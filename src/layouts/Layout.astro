@@ -1,91 +1,104 @@
 ---
-import '../styles/global.css';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
+import "../styles/global.css";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
 
-import '@fontsource/inter/400.css';
-import '@fontsource/inter/500.css';
-import '@fontsource/inter/600.css';
-import '@fontsource/merriweather/700.css';
-import '@fontsource/merriweather/900.css';
+import "@fontsource/inter/400.css";
+import "@fontsource/inter/500.css";
+import "@fontsource/inter/600.css";
+import "@fontsource/merriweather/700.css";
+import "@fontsource/merriweather/900.css";
 
 export interface Props {
-    title: string;
-    description: string;
-    image?: string;
+  title: string;
+  description: string;
+  image?: string;
 }
 
-const { title, description, image = '/og-image.jpg' } = Astro.props;
+const { title, description, image = "/og-image.jpg" } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const socialImageURL = new URL(image, Astro.site);
 ---
 
 <!doctype html>
 <html lang="fr" class="scroll-smooth">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-        <meta name="generator" content={Astro.generator} />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
 
-        <title>{title}</title>
-        <meta name="title" content={title} />
-        <meta name="description" content={description} />
-        <link rel="canonical" href={canonicalURL} />
+    <title>{title}</title>
+    <meta name="title" content={title} />
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL} />
 
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={Astro.url} />
-        <meta property="og:title" content={title} />
-        <meta property="og:description" content={description} />
-        <meta property="og:image" content={new URL(image, Astro.url)} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={socialImageURL} />
 
-        <meta property="twitter:card" content="summary_large_image" />
-        <meta property="twitter:url" content={Astro.url} />
-        <meta property="twitter:title" content={title} />
-        <meta property="twitter:description" content={description} />
-        <meta property="twitter:image" content={new URL(image, Astro.url)} />
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content={canonicalURL} />
+    <meta property="twitter:title" content={title} />
+    <meta property="twitter:description" content={description} />
+    <meta property="twitter:image" content={socialImageURL} />
 
-        <script type="application/ld+json">
-          {
-            "@context": "https://schema.org",
-            "@type": "LocalBusiness",
-            "name": "William SART - Développeur Web",
-            "image": "https://www.william-sart.fr/og-image.jpg",
-            "description": "Développeur web freelance basé à Carros (06). Création de sites vitrines et applications métiers sur-mesure pour les TPE et artisans.",
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": "Carros",
-              "postalCode": "06510",
-              "addressRegion": "Provence-Alpes-Côte d'Azur",
-              "addressCountry": "FR"
-            },
-            "url": "https://www.william-sart.fr",
-            "telephone": "+33675237568",
-            "priceRange": "€€",
-            "areaServed": ["Carros", "Nice", "Alpes-Maritimes", "Grasse", "Cannes"]
-          }
-        </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "William SART - Développeur Web",
+        "image": "https://www.william-sart.fr/og-image.jpg",
+        "description": "Développeur web freelance basé à Gérardmer (88). Création de sites vitrines et applications métiers sur-mesure pour les TPE, artisans et commerçants dans les Vosges et partout en France.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Gérardmer",
+          "postalCode": "88400",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "url": "https://www.william-sart.fr",
+        "telephone": "+33675237568",
+        "priceRange": "€€",
+        "areaServed": [
+          "Gérardmer",
+          "Vosges",
+          "Saint-Dié-des-Vosges",
+          "Épinal",
+          "Remiremont",
+          "La Bresse",
+          "France"
+        ]
+      }
+    </script>
 
-        <script is:inline>
-            var _paq = window._paq = window._paq || [];
-            /* Désactivation stricte des cookies */
-            _paq.push(['disableCookies']);
-            _paq.push(['trackPageView']);
-            _paq.push(['enableLinkTracking']);
-            (function() {
-            var u="//stats.william-sart.fr/";
-            _paq.push(['setTrackerUrl', u+'matomo.php']);
-            _paq.push(['setSiteId', '1']);
-            var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
-            g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
-            })();
-        </script>
-    </head>
-    
-    <body class="bg-artisan-bg text-artisan-text antialiased">
-        <Header />
-        
-        <slot />
-        
-        <Footer />
-    </body>
+    <script is:inline>
+      var _paq = (window._paq = window._paq || []);
+      /* Désactivation stricte des cookies */
+      _paq.push(["disableCookies"]);
+      _paq.push(["trackPageView"]);
+      _paq.push(["enableLinkTracking"]);
+      (function () {
+        var u = "//stats.william-sart.fr/";
+        _paq.push(["setTrackerUrl", u + "matomo.php"]);
+        _paq.push(["setSiteId", "1"]);
+        var d = document,
+          g = d.createElement("script"),
+          s = d.getElementsByTagName("script")[0];
+        g.async = true;
+        g.src = u + "matomo.js";
+        s.parentNode.insertBefore(g, s);
+      })();
+    </script>
+  </head>
+
+  <body class="bg-artisan-bg text-artisan-text antialiased">
+    <Header />
+
+    <slot />
+
+    <Footer />
+  </body>
 </html>
